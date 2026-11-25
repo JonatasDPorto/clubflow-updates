@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "channel": "beta",
+  "version": "2.0.1-beta.9",
+  "tag": "v2.0.1-beta.9",
+  "manifestUrl": "https://github.com/JonatasDPorto/clubflow-updates/releases/download/v2.0.1-beta.9/clubflow-update-manifest.json",
+  "publishedAt": "2026-11-25T18:10:49Z",
+  "keyId": "clubflow-prod-2026-01",
+  "signature": "z7NB2YSyzXlkdZyZX7XCzsZQFZNQq95JLAofuCrsaVR9z1frxBhtorM/+zI2aiHqHRk2NB6GWdjKoEhoB1XjAQ=="
+}
