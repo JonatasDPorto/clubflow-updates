@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "channel": "beta",
-  "version": "2.0.1-beta.10",
-  "tag": "v2.0.1-beta.10",
-  "manifestUrl": "https://github.com/JonatasDPorto/clubflow-updates/releases/download/v2.0.1-beta.10/clubflow-update-manifest.json",
-  "publishedAt": "2026-11-25T19:19:05Z",
+  "version": "2.0.1-beta.13",
+  "tag": "v2.0.1-beta.13",
+  "manifestUrl": "https://github.com/JonatasDPorto/clubflow-updates/releases/download/v2.0.1-beta.13/clubflow-update-manifest.json",
+  "publishedAt": "2026-11-26T14:01:01Z",
   "keyId": "clubflow-prod-2026-01",
-  "signature": "ZHd7yA4xx5n5BLh823s9COEWdn+BhF+kAm2MoQRGtGor6Cx5s2KgliSte6uQc2noORqzsd07zeWL9OR+6kFpDA=="
+  "signature": "i3I1D4wnDAtr+6J7Mrlb5Uo2nOq7qPr4M1KGVlD+C49K1Ltz+cxyilS4pasgtRUD34jNQo5f6bq4QhI++5cKDA=="
 }
